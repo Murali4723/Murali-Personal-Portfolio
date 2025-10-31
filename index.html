@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+    	<meta charset="UTF-8">
+    	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    	<title>Personal Portfolio</title>
+    	<link rel="stylesheet" href="style.css">
+    	<script src="https://kit.fontawesome.com/0ff319aedc.js" crossorigin="anonymous"></script>
+        <script src="script.js" defer></script>
+	</head>
+<body>
+	<div id="header">
+    	<div class="container">
+        	<nav>
+                <h3>Murali Ganesh Seeram</h3>
+                <button id="menu-toggle" aria-label="Toggle navigation menu">
+                    <i class="fas fa-bars" id="menu-icon"></i>
+                </button>
+                <div class="nav-links">
+                    <div class="social-nav">
+                        <a href="https://www.linkedin.com/in/murali-ganesh-seeram-9a6b62258/" target="_blank" rel="noopener" title="Connect on LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                            <span class="sr-only">LinkedIn Profile</span>
+                        </a>
+                        <a href="https://github.com/Murali4723" target="_blank" rel="noopener" title="View GitHub Projects">
+                            <i class="fab fa-github"></i>
+                            <span class="sr-only">GitHub Profile</span>
+                        </a>
+                        <a href="https://www.kaggle.com/seerammuraliganesh" target="_blank" rel="noopener" title="View Kaggle Profile">
+                            <i class="fab fa-kaggle"></i>
+                            <span class="sr-only">Kaggle Profile</span>
+                        </a>
+                        <a href="mailto:muraliganeshseeram4723@gmail.com" title="Send Email">
+                            <i class="far fa-envelope"></i>
+                            <span class="sr-only">Email Me</span>
+                        </a>
+                    </div>
+                    <div class="nav-buttons">
+                        <a href="#contact" class="nav-btn hire-btn">Hire Me</a>
+                        <a href="#contact" class="nav-btn contact-btn">Contact</a>
+                    </div>
+                </div>
+            </nav>
+            <div class="header-content">
+                <div class="header-image">
+                    <img src="images/profile.jpg" alt="Murali Ganesh Seeram">
+                </div>
+                <div class="header-text">
+                    <p>DATA SCIENTIST / DATA ANALYST</p>
+                    <h1>Hi, I'm <span>MURALI GANESH</span></h1>
+                    <div class="subtitle">Building intelligent solutions through data science, machine learning, and analytics. Transforming complex data into actionable insights.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+<!----------about----------->
+<!-- 
+<div id="about">
+    <div class="container">
+        <div class="row">
+            <div class="about-col-1">
+                <img src="images/user_1.png" alt="user">
+            </div>
+            <div class="about-col-2">
+                <h1 class="sub-title">About Me</h1>
+                <p class="lead">I build practical data products that turn noisy data into clear, actionable insights. My work spans machine learning, analytics, and web-backed data applications — with a focus on reproducible, production-ready solutions.</p>
+
+                <p>Highlights:</p>
+                <ul class="about-highlights">
+                    <li><strong>What I do:</strong> ML model development, data analysis, dashboarding, and ETL/automation.</li>
+                    <li><strong>Tools I use:</strong> Python, SQL, pandas, NumPy, scikit-learn, Django, Tableau, Power BI.</li>
+                    <li><strong>Outcomes I deliver:</strong> predictive models, interactive dashboards, and deployable data services that improve decision-making.</li>
+                </ul>
+
+                <p>If you'd like to collaborate or see specific project details, <a href="#Contact" class="btn btn2">get in touch</a>.</p>
+            </div>        </div>
+    </div>
+</div> -->
+
+<!-- Education & Experience (animated tree) -->
+<div id="edu-experience">
+	<div class="container">
+		<h1 class="sub-title"></h1>
+		<div class="edu-exp-grid">
+			<div class="glass-card" id="education-card">
+				<h3>Education</h3>
+				<ul>
+					<li><strong>B.Tech in Computer Science & Engineering</strong><br><small>2020 — 2024</small></li>
+					<li><strong>Intermediate</strong><br><small>2018 — 2020</small></li>
+					<li><strong>SSC</strong><br><small>2018</small></li>
+				</ul>
+			</div>
+			<div class="glass-card" id="training-card">
+				<h3>Training & Certifications</h3>
+				<ul>
+					<li>
+						<strong>Dr. Reddy's Tech Foundation</strong>
+						<p>Data Science Intensive Program (Onsite)</p>
+						<small>3 Months Intensive Training</small>
+					</li>
+					<li>
+						<strong>TEKS Academy, Hyderabad</strong>
+						<p>Python Full Stack Development</p>
+						<small>Aug 2024 — Dec 2024</small>
+					</li>
+				</ul>
+			</div>
+			<div class="glass-card" id="experience-card">
+				<h3>Experience</h3>
+				<ul>
+					<li>
+						<strong>Data Science Intern</strong>
+						<p>Dr. Reddy's Foundation</p>
+						<small>Jan 2025 — May 2025 (6 months)</small>
+						<p class="exp-details">Applied machine learning and data analysis skills in real-world projects during an intensive internship program.</p>
+					</li>
+					<!-- <li>
+						<strong>Data Scientist</strong>
+						<small>2025 — Present</small>
+					</li>
+					<li>
+						<strong>Python Full Stack Developer</strong>
+						<small>2024</small>
+					</li> -->
+				</ul>
+			</div>
+		</div>
+	</div>
+</div>
+
+<!-------------technical skills--------->
+<div id="technical-skills">
+    <div class="container">
+        <h1 class="sub-title">Technical Skills</h1>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python">
+                <p>Python</p>
+            </div>
+            <div class="skill-card">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="SQL">
+                <p>SQL</p>
+            </div>
+            <div class="skill-card">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy">
+                <p>NumPy</p>
+            </div>
+            <div class="skill-card">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="Pandas">
+                <p>Pandas</p>
+            </div>
+            <div class="skill-card">
+                <img src="https://matplotlib.org/stable/_images/sphx_glr_logos2_003.png" alt="Matplotlib">
+                <p>Matplotlib</p>
+            </div>
+            <div class="skill-card">
+                <img src="https://seaborn.pydata.org/_static/logo-wide-lightbg.svg" alt="Seaborn">
+                <p>Seaborn</p>
+            </div>
+            <div class="skill-card">
+                <img src="https://scikit-learn.org/stable/_static/scikit-learn-logo-small.png" alt="Scikit-learn">
+                <p>Scikit-learn</p>
+            </div>
+            <div class="skill-card">
+                <img src="https://www.tableau.com/sites/default/files/2022-04/TableauLogo_RGB.png" alt="Tableau">
+                <p>Tableau</p>
+            </div>
+            <!-- <div class="skill-card">
+                <img src="https://powerbi.microsoft.com/pictures/shared/social/social-default-image.png" alt="Power BI">
+                <p>Power BI</p>
+            </div> -->
+            <div class="skill-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/3/34/Microsoft_Office_Excel_%282019%E2%80%93present%29.svg" alt="Excel">
+                <p>Excel</p>
+            </div>
+            <div class="skill-card">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" alt="Django">
+                <p>Django</p>
+            </div>
+            <div class="skill-card">
+                <img src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-BI.svg" alt="Machine Learning">
+                <p>Power BI</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-------------services--------->
+<div id="services">
+    <div class="container">
+        <h1 class="sub-title">My Services</h1>
+        <div class="services-list">
+            <div>
+                <i class="fas fa-brain"></i>
+                <h2>Data Science & ML</h2>
+                <p>Implementing machine learning models, predictive analytics, and statistical analysis to derive actionable insights. 
+                   Expertise in classification, regression, clustering, and deep learning using Python and scikit-learn.</p>
+                <a href="#">Learn more</a>
+            </div>
+            <div>
+                <i class="fas fa-chart-line"></i>
+                <h2>Data Analytics</h2>
+                <p>Transforming raw data into meaningful insights using Power BI, Tableau, and Excel. 
+                   Creating interactive dashboards, business intelligence reports, and data visualizations for informed decision-making.</p>
+                <a href="#">Learn more</a>
+            </div>
+            <div>
+                <i class="fas fa-database"></i>
+                <h2>Full Stack Data Apps</h2>
+                <p>Developing end-to-end data applications using Django, Python, and modern databases. 
+                   Building interactive web interfaces for data visualization, analysis, and machine learning model deployment.</p>
+                <a href="#">Learn more</a>
+            </div>
+
+        </div>
+
+    </div>
+</div>
+<!----------------portfolio------------>
+<div id="Portfolio">
+	<div class="container">
+		<h1 class="sub-title">My Work</h1>
+		<div class="work-list">
+			<div class="work">
+				<img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&q=80&w=1470" alt="Finance Sentiment Analysis" />
+				<div class="layer">
+					<h3>Finance Sentiment Analysis using NLP</h3>
+					<p>Developed a Natural Language Processing model to analyze financial news sentiment, 
+					   helping investors make informed decisions through real-time market sentiment analysis.</p>
+					<a href="https://github.com/Murali4723/Finance_Sentiment_NLP" title="View Finance Sentiment Analysis Project"><i class="fas fa-external-link-alt"></i></a>
+				</div>
+			</div>
+			<div class="work">
+				<img src="https://images.unsplash.com/photo-1548092372-0d1bd40894a3?auto=format&fit=crop&q=80&w=1470" alt="Cyber Threat Analysis" />
+				<div class="layer">
+					<h3>Cyber Threat Detection in Android Apps</h3>
+					<p>Built a machine learning model to detect malicious Android applications, 
+					   analyzing app behaviors and permissions to identify potential security threats.</p>
+					<a href="https://github.com/Murali4723/CYBER-THREAT-ANALYSIS-ON-ANDROID-APPS-USING-ML" title="View Cyber Threat Analysis Project"><i class="fas fa-external-link-alt"></i></a>
+				</div>
+			</div>
+			<div class="work">
+				<img src="https://images.unsplash.com/photo-1600423115367-87ea7661688f?auto=format&fit=crop&q=80&w=1469" alt="Apple Quality Prediction" />
+				<div class="layer">
+					<h3>Apple Quality Prediction</h3>
+					<p>Implemented a machine learning model to predict apple quality based on various parameters, 
+					   helping farmers and distributors ensure product quality.</p>
+					<a href="https://github.com/Murali4723/Apple-Quality-Prediction-ML" title="View Apple Quality Prediction Project"><i class="fas fa-external-link-alt"></i></a>
+				</div>
+			</div>
+			<div class="work">
+				<img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=1470" alt="Sales Dashboard" />
+				<div class="layer">
+					<h3>Sales Performance Dashboard</h3>
+					<p>Created an interactive Tableau dashboard for sales analytics, 
+					   providing real-time insights into revenue trends, product performance, and regional analysis.</p>
+					<a href="#" title="View Sales Dashboard Project"><i class="fas fa-external-link-alt"></i></a>
+				</div>
+			</div>
+			<div class="work">
+				<img src="https://images.unsplash.com/photo-1542744094-3a31f272c490?auto=format&fit=crop&q=80&w=1470" alt="HR Analytics" />
+				<div class="layer">
+					<h3>HR Analytics Dashboard</h3>
+					<p>Developed a comprehensive Power BI dashboard for HR metrics, 
+					   analyzing employee performance, retention, and workforce demographics.</p>
+					<a href="https://github.com/Murali4723/HR-Analysis-Dashboard-Using-PowerBI" title="View HR Analytics Project"><i class="fas fa-external-link-alt"></i></a>
+				</div>
+			</div>
+			<div class="work">
+				<img src="https://images.unsplash.com/photo-1580048915913-4f8f5cb481c4?auto=format&fit=crop&q=80&w=1470" alt="UPI Transaction Analysis" />
+				<div class="layer">
+					<h3>UPI Transaction Analysis</h3>
+					<p>Created an interactive Power BI dashboard analyzing UPI transaction patterns, 
+					   trends, and user behaviors across different payment platforms.</p>
+					<a href="#" title="View UPI Analysis Project"><i class="fas fa-external-link-alt"></i></a>
+				</div>
+			</div>
+		</div>
+		<a href="#" class="btn">View All Projects</a>
+	</div>
+</div>
+<!----------------contact------------>
+    <!-- Contact Section -->
+    <div id="contact" class="contact-section">
+        <div class="container">
+            <h1 class="sub-title">Contact Me</h1>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Let's Connect</h3>
+                    <p>Feel free to reach out for collaborations, opportunities, or just to say hello!</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <a href="mailto:muraliganeshseeram4723@gmail.com">muraliganeshseeram4723@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div class="contact-text">
+                                <h4>Location</h4>
+                                <p>Visakhapatnam, Andhra Pradesh, India</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <div class="contact-text">
+                                <h4>Phone</h4>
+                                <a href="tel:+91XXXXXXXXXX">+91 7386077821</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/murali-ganesh-seeram-9a6b62258/" target="_blank" rel="noopener" title="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://github.com/Murali4723/" target="_blank" rel="noopener" title="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.kaggle.com/seerammuraliganesh" target="_blank" rel="noopener" title="Kaggle">
+                            <i class="fab fa-kaggle"></i>
+                        </a>
+                        <a href="mailto:muraliganeshseeram4723@gmail.com" title="Send Email">
+                            <i class="far fa-envelope"></i>
+                           
+                        </a>
+                    </div>
+                </div>
+
+                <!-- <div class="contact-form">
+                    <form name="submit-to-google-sheet">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="Name" placeholder="Enter your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="Email" placeholder="Enter your email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="Subject" placeholder="What's this about?">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="Message" placeholder="Your message here..." required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                    <span id="msg"></span>
+                </div> -->
+            </div>
+        </div>
+    </div>
+
+    <div class="copyright">
+        <p>Copyright © 2025 Murali Ganesh <i class="fas fa-heart"></i></p>
+    </div>
+</div>
+
+
+
+
+
+
+
+<!-- Tab functions removed (About section simplified; using tree for education/experience) -->
+<script>
+
+	var sidemenu= document.getElementById("sidemenu")
+
+	function openmenu(){
+		sidemenu.style.right="0";
+
+	}
+	function closemenu(){
+		sidemenu.style.right="-200px";
+		
+	}
+</script>
+<script>
+	const scriptURL = 'https://script.google.com/macros/s/AKfycbxSV0vW0OIz0PyzsJDH-2Aln1di5xxYDuHE5nhizGYN_oRglljFimffl1HK6Vmh1plK/exec';
+    const form = document.forms['submit-to-google-sheet'];
+    const msg = document.getElementById('msg');
+  
+    form.addEventListener('submit', e => {
+        e.preventDefault();
+        const submitBtn = form.querySelector('.submit-btn');
+        submitBtn.textContent = 'Sending...';
+        submitBtn.disabled = true;
+
+        fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+            .then(response => {
+                msg.innerHTML = "Message sent successfully!";
+                msg.style.color = "#61b752";
+                form.reset();
+                setTimeout(() => {
+                    msg.innerHTML = "";
+                }, 5000);
+            })
+            .catch(error => {
+                msg.innerHTML = "Error sending message. Please try again.";
+                msg.style.color = "#e74c3c";
+                console.error('Error!', error.message);
+            })
+            .finally(() => {
+                submitBtn.textContent = 'Send Message';
+                submitBtn.disabled = false;
+            });
+    });
+</script>
+</body>
+</html>
+
+<script>
+document.addEventListener('DOMContentLoaded', function(){
+	// Initialize tree collapsed state
+	document.querySelectorAll('.tree li ul').forEach(ul => { ul.style.maxHeight = '0px'; });
+	// Setup toggles
+	document.querySelectorAll('.tree .node').forEach(node => {
+		node.setAttribute('role','button');
+		node.setAttribute('aria-expanded','false');
+		node.addEventListener('click', function(){
+			const li = this.parentElement;
+			const child = li.querySelector('ul');
+			if(!child) return;
+			const opening = !li.classList.contains('open');
+			if(opening){
+				li.classList.add('open');
+				child.style.maxHeight = child.scrollHeight + 'px';
+				this.setAttribute('aria-expanded','true');
+			} else {
+				li.classList.remove('open');
+				child.style.maxHeight = '0px';
+				this.setAttribute('aria-expanded','false');
+			}
+		});
+		node.addEventListener('keydown', function(e){ if(e.key === 'Enter' || e.key === ' ') { e.preventDefault(); this.click(); } });
+	});
+});
+</script>
+
+</body>
+</html>
